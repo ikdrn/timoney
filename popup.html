@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timoney - 時給設定</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="popup-header">
+      <h1 class="popup-title">Timoney</h1>
+      <p class="popup-subtitle">Time is Money</p>
+    </div>
+
+    <div class="popup-content">
+      <div class="form-group">
+        <label for="hourlyRate" class="form-label">時給（円/時）</label>
+        <div class="input-wrapper">
+          <span class="currency-symbol">¥</span>
+          <input
+            type="number"
+            id="hourlyRate"
+            class="form-input"
+            min="0"
+            step="100"
+            value="1500"
+            placeholder="例：1500"
+          >
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">投資シミュレーション</label>
+        <p class="form-description">年利 5%、10年間の複利計算</p>
+      </div>
+
+      <div class="button-group">
+        <button id="saveBtn" class="btn btn-primary">保存</button>
+      </div>
+
+      <div id="statusMessage" class="status-message"></div>
+    </div>
+
+    <div class="popup-footer">
+      <p class="footer-text">v1.0.0</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
